@@ -12,16 +12,16 @@ date '+[%H:%M:%S-%d/%m/%y]'
 PROJECT_HOME=${HOME}/nlp1 
 INSTRUCTION_TYPE="few-shot"
 MODEL_NAME="qwen-0.5b-instruct"
-INPUT_OOD_PATH="part3/data/ood_set.pkl"
-OUTPUT_OOD_PATH="part3/predictions/ood"
+INPUT_OOD_PATH="Project3/data/ood_set.pkl"
+OUTPUT_OOD_PATH="Project3/predictions/ood"
 
 echo "Activating environment"
 #Add the path to the virtual environment you have created
-source /home/eilia/nlp1-student/.venv/bin/activate
+source /home/scur0060/NLP1/Project3/.venv/bin/activate
 
 echo "Executing python script"
 # In order to generate the out-of-distribution predictions
-python3 part3/utils/generate.py \
+python3 Project3/utils/generate.py \
   --instruction_type "${INSTRUCTION_TYPE}" \
   --model_name "${MODEL_NAME}" \
   --input_path "${INPUT_OOD_PATH}" \

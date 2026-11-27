@@ -13,8 +13,8 @@ PROJECT_HOME=${HOME}/nlp1
 FOLD=0
 INSTRUCTION_TYPE="0-shot"
 MODEL_NAME="qwen-0.5b-instruct-ft-lora"
-INPUT_OOD_PATH="part3/data/ood_set.pkl"
-OUTPUT_OOD_PATH="part3/predictions/ood"
+INPUT_OOD_PATH="Project3/data/ood_set.pkl"
+OUTPUT_OOD_PATH="Project3/predictions/ood"
 ADAPTER_PATH="/projects/0/gusr0466/eilia/lora-models"
 
 echo "Activating environment"
@@ -24,7 +24,7 @@ source /home/eilia/nlp1-student/.venv/bin/activate
 echo "Executing python script"
 
 # In order to generate the out-of-distribution predictions
-python3 part3/utils/generate.py \
+python3 Project3/utils/generate.py \
   --fold "${FOLD}" \
   --instruction_type "${INSTRUCTION_TYPE}" \
   --model_name "${MODEL_NAME}" \
