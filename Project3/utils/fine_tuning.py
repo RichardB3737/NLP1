@@ -83,7 +83,7 @@ class FineTuning:
         Just respond with the letter of the category (A/B/C/D).\n\n"""
 
         #{0: "World", 1: "Sports", 2: "Business", 3: "Science/Technology"}
-        map_label_to_topic = {0: "A", 1: "B", 2: "C", 3: "D"}
+        map_label_to_topic = {0: "C", 1: "B", 2: "A", 3: "D"}
         topic = map_label_to_topic[example[1]]
 
         instance = f"Input: {example[0]}\nAnswer:"
@@ -171,15 +171,15 @@ if __name__ == "__main__":
     args.add_argument("--use_bf16", action=argparse.BooleanOptionalAction, default=True)
     args.add_argument("--output_dir", type=str, default="/home/scur0060/NLP1/Project3/lora-models")
     args.add_argument("--seed", type=int, default=0)
-    args.add_argument("--num_train_epochs", type=int, default=1)
+    args.add_argument("--num_train_epochs", type=int, default=20)
     args.add_argument("--per_device_train_batch_size", type=int, default=64)
     args.add_argument("--per_device_eval_batch_size", type=int, default=64)
     args.add_argument("--learning_rate", type=float, default=2e-4)
-    args.add_argument("--logging_steps", type=int, default=1000)
+    args.add_argument("--logging_steps", type=int, default=37)
     args.add_argument("--save_strategy", type=str, default="epoch")
     args.add_argument("--report_to", type=str, default="none")
     args.add_argument("--eval_steps", type=int, default=1000)
-    args.add_argument("--eval_strategy", type=str, default="steps")
+    args.add_argument("--eval_strategy", type=str, default="epoch")
     args.add_argument("--save_steps", type=int, default=1000)
     args.add_argument("--r", type=int, default=8)
     args.add_argument("--lora_alpha", type=int, default=16)
