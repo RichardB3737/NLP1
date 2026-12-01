@@ -1,0 +1,3500 @@
+{
+    "0": {
+        "sentence": "I take it personally when people call my dog a he. Toni is a girls name too #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "1": {
+        "sentence": "RT @user Im Prolife and Abortion has and will always be taking a life!  #ChooseLife #Christians #Prolife... #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "2": {
+        "sentence": ".@ClimatParis2015, the climate science forum begins today. Follow its progress on #CFCC15 #SustainableDevelopment #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "3": {
+        "sentence": "Population growth is only a problem because humans treat the earth like shit.  #govegan #environment #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "4": {
+        "sentence": "All of this has nothing to do w providing medical care - @user on TRAP regulations #scraptrap #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "5": {
+        "sentence": "@user you should be nice to me anyways #NicerInternet #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "6": {
+        "sentence": "Attenborough: 'The real problem is global' i.e. not just me, or you, but us #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "7": {
+        "sentence": "In other news, this week FoxNews lost half its viewers due to heart attacks. Well, at least they have Obamacare.    #UniteBIue #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "8": {
+        "sentence": "@user @user @user So proud of you! Soon, we will show who we really are. Keep up the good work! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "9": {
+        "sentence": "There's an undeniable inverse correlation between women's right to choose and crime rates #womensrights #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "10": {
+        "sentence": "If #BlackLivesMatter why not black babies in the womb? Somehow their lives don't matter.... puzzled with that one. #catholic #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "11": {
+        "sentence": "DEAR FEMINISTS  So I am a waste of time for not joining your feminist cult? Mormons say the same when close the door. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "12": {
+        "sentence": "@user  Broke, as in Dead broke\" Elitist Nauseating Get behind the rope  Hateful Arrogant Z Ideologue  Someone else add Z. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "13": {
+        "sentence": "They know what's best for their safety. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "14": {
+        "sentence": "Undergirding every important issue today is this:  what is truth?  #marriage #racism #gender #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "15": {
+        "sentence": "@user  yes but silica dust emissions are up and little is done about it at the state level and it effects #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "16": {
+        "sentence": "If you do not repent your emission of CO2 you will end up in hell #bible #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "17": {
+        "sentence": "The natural world is part of our inheritance, we have to protect it  @user with @user on #BBC #Earth #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "18": {
+        "sentence": "Grr! That subject is not allowed to be joked about! - Typical Feminist, regarding every topic of humor #SpankAFeminist #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "19": {
+        "sentence": "Anyone else starting to notice the general demographic of feminists is like fucking high-schoolers. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "20": {
+        "sentence": "EVERYDAY AMERICANS AND THEIR FAMILIES NEED A CHAMPION AND HILLARY WILL BE THAT CHAMPION.   #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "21": {
+        "sentence": "The enemy will not be threatened by your faith until you decide to live by it. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "22": {
+        "sentence": "Wasn't the original #ScoobyVan also full of unemployed hippies & a stupid dog, who lived to meddle in other people's business? #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "23": {
+        "sentence": "@user RobertRedford + Pope say time is now. GreenNH3 is ready to roll. We all want machines. What is holdup ? #pollution #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "24": {
+        "sentence": "#SEBAMM #SEB2015: Prtner explains the work of the #IPCC #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "25": {
+        "sentence": "@user I can kind of see myself doing what she's doing #Femalepower #yolo #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "26": {
+        "sentence": "Don't see the big deal about all this #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "27": {
+        "sentence": "Life, what a beautiful choice. Adoption. Not abortion.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "28": {
+        "sentence": "Time to make a change in my boxing style can u say @user style but still be great on my defense #beastmode #boxing #ximenez #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "29": {
+        "sentence": "A quote from mother about being a woman: \"We really got it shit didn't we?\" Aye. Bring on fourth wave feminism! #4thwavefeminism #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "30": {
+        "sentence": "@user 1/3 of my generation is missing. And it can't be changed. But we can change the future.   #ProLifeYouth #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "31": {
+        "sentence": "#DemocRAT2014Slogans: \"Why work? When you can VOTE DemocRAT - twice!\" #tcot #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "32": {
+        "sentence": "@user u have no reason to need feminism in the 1st world.u are equal. Stop trying to make a case for victimhood. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "33": {
+        "sentence": "America needs a champion!-H  No thanks,@HillaryClinton we don't need a champion, especially if you're that \"champion\".   #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "34": {
+        "sentence": "It's time to end the #deathpenalty in the United States. #wholelife #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "35": {
+        "sentence": "Ignoring peer-reviewed research and empirical evidence is such a feminist thing to do. #GamerGate #NotYourShield #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "36": {
+        "sentence": "True education and a free mind is the best weapon against any obstacle. #SAHD  #freethinkers  #homeschooling  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "37": {
+        "sentence": "What can young people do about climate change? @user @user @user @user  #youth #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "38": {
+        "sentence": "I'm 19 years old and care about politics and elections.... I feel like I'm 67 years old #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "39": {
+        "sentence": "@user @user @user you Cora ignore that IRE export the 'problem',to UK @user #itwontgoaway #repealthe8th #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "40": {
+        "sentence": ".@johnny_nimble @user @user \"Equality\": a term used by feminists to poorly hide supremacist agendas. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "41": {
+        "sentence": "Hillary is killing it so far on the trail. She's finally showing her personal side and I think it will benefit her profoundly. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "42": {
+        "sentence": "people actually brag about how dank their shatter wax shit is on instagram pls kill me #lol #dabs #wax #420 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "43": {
+        "sentence": "@user the premeditated taking of an innocent human life is 1st degree murder, and you know it. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "44": {
+        "sentence": "Keep the faith. The most amazing things in life tend to happen right at the moment you're about to give up hope. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "45": {
+        "sentence": "Beware of the prosperity doctrines of greed and vanity! #deception #Greed #vanity #truth #wisdom #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "46": {
+        "sentence": "@user @user @user @user @user #EngineeringInnovation. Future Green Tech to deal with #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "47": {
+        "sentence": "@user  A Rainbow logo? Did u know only 4% of the US is gay? (2010 Census). #WhyImNotVotingForHillary #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "48": {
+        "sentence": "Sometimes God could be protecting you from something when things don't go the way you want them to.  Trust His will. #wisdom #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "49": {
+        "sentence": "Scary stat of the day: 7% of the area of urban greenspace in England has been lost since 2001 @user #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "50": {
+        "sentence": "Every time I was told I was bossy rather than assertive I took it as a compliment, #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "51": {
+        "sentence": "RT @user One of the most brilliant BS stories created by man to subjugate others:  #LeftistLiesIsBS #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "52": {
+        "sentence": "Nothing could be more dangerous to the existence of this Republic than to introduce religion into politics - Robert Green Ingersoll #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "53": {
+        "sentence": "@user not good when only @user defends you. Your big mouth & giant ego are your downfall #stupidisasstupiddoes #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "54": {
+        "sentence": "Thr r no rights w/o responsibilities. The rt 2 bodily autonomy comes w/ the responsibility 2 care 4 1's unborn child #ProLifeYouth #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "55": {
+        "sentence": "@user Yes,a \"greater\" understanding because ur's is \"superior\" 2 mine LOL #IDontNeedFeminism #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "56": {
+        "sentence": "Where's the campaign store is the real question? I am ready to buy some Hillary gear",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "57": {
+        "sentence": "Serious question for my atheist libertarians: How can rights exist without God? #ChristianLibertarian #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "58": {
+        "sentence": "Religion causes an arrested social development, which stopped having any sense centuries ago #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "59": {
+        "sentence": "take faith that almost every political entity around you, whether dissident or not, serves no good purpose #Dempublicans #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "60": {
+        "sentence": "Leaving Christianity enables you to love the people you once rejected. #freethinker #Christianity #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "61": {
+        "sentence": "Since #roevwade 1/3 of my #generation has been #aborted. Where were their #rights?youthgen #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "62": {
+        "sentence": "@user WHY IS IT THAT YOUR CLOTHING LINE IS MADE IN CHINA? Can U say Lier pants on fire? #morningjoe #unitedblue #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "63": {
+        "sentence": "I've removed the term #feminist from by bio because racist, transphobic, white feminists have fucked it up for everyone. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "64": {
+        "sentence": "RT alvedaking: The most disturbing thing we to this planet is to flood our streets with the #blood of #children from #HappyEarthD... #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "65": {
+        "sentence": "The only way I support Hillary was if Elizabeth Warren ran or Karl Marx was running #2016 #Clinton2016",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "66": {
+        "sentence": "@user @user @user time will prove who's right. #disease #drought #obesity #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "67": {
+        "sentence": "There is one more basic cause [of the abuse of women], and that is that, in general, men don't give a damn. (Jimmy Carter) #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "68": {
+        "sentence": "@user @user You're proud of that? #ShoalLake #boilwater #FortChip #cancer #Vanuatu #BalaFalls #landscapingissues #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "69": {
+        "sentence": "#CPC thinks they can run antisocial personal attack advertising on #socialmedia! LOL! #cdnpoli #StopHarper #FeelTheBern #fnpoli #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "70": {
+        "sentence": "Bigoted much? Rt>@RockyMtsunshine no doubt you were there in your pink tights and matching feathers and saw the whole non-thing? #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "71": {
+        "sentence": "#BENGHAZI WAIT DID I SAY \"THANK GOD?\" VOTERS? SRY!! MT!! I MEANT \"THANK GOODNESS!\" NO OFFENSE INTENDED! ##tcot #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "72": {
+        "sentence": "@user @user @user Denial isn't just a river in Egypt. It's #gop strategy. #racism #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "73": {
+        "sentence": "@user @user @user Yeah, she's a real forward thinker! Lol  #MakeAmericaGreatAgain #WhyImNotVotingForHillary #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "74": {
+        "sentence": "I get a lot of shit for saying boobs are sexual. I'm sorry you call me ignorant all you want but its true #freethenippple #boobs #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "75": {
+        "sentence": "It is a #poverty to decide that a #child must #die so you may live as you wish. -Mother Teresa #prolifeyouth #prolifegen #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "76": {
+        "sentence": "RT @user Follow if you stand against Hillary in 2016! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "77": {
+        "sentence": "@user it is legal bro and its #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "78": {
+        "sentence": "I'm #ThatChampion who got kicked off the #Watergate team due to misconduct.  #tcot",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "79": {
+        "sentence": "men suck. women suck. everybody sucks #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "80": {
+        "sentence": "@user Young man, stop wearing your sister's clothes and makeup. You look ridiculous. #SpankAFeminist #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "81": {
+        "sentence": "Why Is The Pope Upset?  via @user #UnzippedTruth #PopeFrancis #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "82": {
+        "sentence": "Shivaji Maharaj had 700 pathans. 35% muslim soldiers. Two muslim bodyguards. Stop glorifying him as anti muslim u idiot Bhakts!! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "83": {
+        "sentence": "@user it must be hard work burying the @user anti-LGBT rights record #LoveWins #FeelTheBern #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "84": {
+        "sentence": "Hillary LIES, yet people still desire her as the President of the United States. #sad #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "85": {
+        "sentence": "@user You would force a woman to risk her health, sanity, and life, to continue a doomed pregnancy. Against her will. No.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "86": {
+        "sentence": "When you fav supports the wrong candidate  (@ladygaga)  #Bernie2016 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "87": {
+        "sentence": "Messed up: Being outraged that it's legal to distribute images of abortion, but being fine with abortion being legal. #No2Trudeau #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "88": {
+        "sentence": "Men don't have a right to talk over you, you're voice is important, you are a goddess and don't deserve to be silenced #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "89": {
+        "sentence": "Religions are proud when there isn't evidence for one of their made-up stories.  #freethinker #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "90": {
+        "sentence": "Our spirits Live on - thru the FAMILY BLOODLINE  - ONCE YOUR Bloodline is Destroyed  - U WILL NEVER REINCARNATE AGAIN   #LGBT #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "91": {
+        "sentence": "@user I'm not surprised murder is legal in Israel, should be illegal in civilized countries like USA #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "92": {
+        "sentence": "@user @user  Very nice work. I'm happy to hear your autistic friend is able to express himself this way #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "93": {
+        "sentence": "It is offensive when the mexican flag flies on US soil. California state capital. #Lovewins #univision #foxnews #DonaldTrump #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "94": {
+        "sentence": "@user  22wks is too late to be able to have a termination in my opinion, these triplets are babies not a bunch of cells. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "95": {
+        "sentence": "@user Actually, the tag was made by feminists so they can narcissistically post selfies to prove they're not ugly. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "96": {
+        "sentence": "Too far? Sorry so is he",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "97": {
+        "sentence": "The facts are in. It is clear as our numbered days. Climate change is humanity's fault. And we are facing extinction. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "98": {
+        "sentence": "@user The more Republicans  talk about social policy the better....for #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "99": {
+        "sentence": "And stay in your houses and do not display yourselves like that of the times of ignorance.\" [Quran 33:33].#islam #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "100": {
+        "sentence": "the Left 10 years ago \"Keep government out of our bedrooms\" Today: \"you must verbally consent to every step\" \"no drunk sex #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "101": {
+        "sentence": "@user There is no such word as impossible if you are walking with the King of Glory. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "102": {
+        "sentence": "It's YOUR plan, I just gotta be #willing to work hard & Seek you! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "103": {
+        "sentence": "@user @user By that time the guy with #Benghazi sign will be arrested. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "104": {
+        "sentence": "_AnAvgJoe_: RT Ruth_Blane: BansalSatnam: RT Ruth_Blane: ReverseDowry: RT Ruth_Blane: manojmane: Take this !! #Feminazi #scrap498a... #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "105": {
+        "sentence": "I will believe the narrative that \"black lives matter\" when ALL black lives matter, all the time. #BlackOnBlackViolence #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "106": {
+        "sentence": "Definitely the #SCOTUS today has landed where women are. #Texas #clinics #issues #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "107": {
+        "sentence": "@user @user nah abi gonna get married to a rich white guy and gonna give me half of the money when they're divorced #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "108": {
+        "sentence": "Today, AB 775 passed out of Committee on Judiciary 3-7. We will let you know how to help! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "109": {
+        "sentence": "@user I hope there is a women's size for the #GameofKings championship belt. Or is that just for men? #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "110": {
+        "sentence": "It's so unfortunate that the systematic destruction of our planet is merely seen to some as a political issue. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "111": {
+        "sentence": "#HILLARY has been lying for so long that her first fib was in morse code #HillNo2016 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "112": {
+        "sentence": "#BlackLivesMatter Protesters wd'rather spray paint #Confederate symbols than concern themselves w/ Millions of Black Lives Lost to #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "113": {
+        "sentence": "@user @user Innocent men should NOT be convicted of domestic violence! #SayNoToFeminism #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "114": {
+        "sentence": "@user @user That doesn't leave much to talk about, then, does it? #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "115": {
+        "sentence": "I get the whole \"Kill your darlings\" advice, but I feel like an abortionist with all these unfinished stories. #Writing  #Literary #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "116": {
+        "sentence": "Women are superior to men in every aspect #feminist #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "117": {
+        "sentence": "@user @user @user @user @user @user  FEEL decides who get support.  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "118": {
+        "sentence": ".@HillaryClinton What's the ambient temperature in #Hell today? Use that as a guide!  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "119": {
+        "sentence": "Hillary must have been at the Navy Yard, under sniper fire!  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "120": {
+        "sentence": "@user I wish u were in Benghazi instead of those great people, chronic liar and power hungry animal #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "121": {
+        "sentence": "When the Last Tree Is Cut Down, the Last Fish Eaten & the Last Stream Poisoned, You Will Realize That You Cannot Eat Money #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "122": {
+        "sentence": "Since 1973 the USA has killed (via abortion) over 5 times the number of ppl Hitler is considered responsible for killing #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "123": {
+        "sentence": "A \"Strong Feminist\" on Twitter is measured by how much she can type without thinking first. (then delete) #GamerGate #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "124": {
+        "sentence": "How anyone can believe a single word that comes out of that woman's mouth is beyond me... #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "125": {
+        "sentence": "Happiness is the pursuit of life and liberty. #TheLUPOL #theism #futurism #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "126": {
+        "sentence": "LED lights, water saving toilets, showerheads, appliances etc. when we renovate, we choose efficient.   #myChangeForClimate #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "127": {
+        "sentence": "#AskRobertRedford Beyond the national level, what can be done on the individual level to mitigate the effects of #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "128": {
+        "sentence": "This just in: Pop culture still hates women. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "129": {
+        "sentence": "@user let's be pretty and put our tits on full display and then get pissed when people look. #logic #wtf #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "130": {
+        "sentence": "Great to see singer turned activist @user on the stage to interview @user #Glastonbury #glasto #charlottechurch #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "131": {
+        "sentence": "Interestingly burning your wife alive suspecting her chastity is a great justice Ram style. @user @user @user #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "132": {
+        "sentence": "Enjoying watching Sir David Attenborough and Obama talk about climate change mitigation #LoveNature #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "133": {
+        "sentence": "I love how #liberals only accuse #conservatives of war on women when we don't want to fund",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "134": {
+        "sentence": "@user Your treatment of the press, Amb Stevens' fam, and the intel of the American ppl is enough to send you to jail #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "135": {
+        "sentence": "#MainauDeclaration2015 watch out guys.. This is HUGE!! #LindauNobel #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "136": {
+        "sentence": "@user Of course @user is silent. That insures she doesn't have 2 stand 4 ANYTHING & less chance of offending voters #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "137": {
+        "sentence": "@user Pressure? It's their job and they are failing miserably at keeping the promises they made.  #GOP #PJNET #Amnesty #Obamacare",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "138": {
+        "sentence": "@user @user is a seven pound baby murderer. Too bad her Mom didn't have the same operation. #Baby #Democrats #Losers #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "139": {
+        "sentence": "@user SO? THt will NEVER erase their support of DOMA & silence on #LGBT #LGBTQ rights until it is politically aventageous. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "140": {
+        "sentence": "Thankful for another day of this awesome life God has given us :) #peace #thankful #goodFather #abundant #joy #life #goodness #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "141": {
+        "sentence": "RT @user Let the righteousness, peace, and joy of the kingdom be established in my life -Rom. 14:17 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "142": {
+        "sentence": ".@dhiggins63 True, your #god, a fiction, is incapable of killing anything. /@PvtFraser #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "143": {
+        "sentence": "If it doesn't warm up soon @user I want my money back on the panels for misselling. #45Minutes #dodgydata #Drtker #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "144": {
+        "sentence": "Abusive Misogynist  @user whining that feminists are blocking him. Let's make his day and all bock him. #YesAllWomen #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "145": {
+        "sentence": "Thx @user @user had fun in my home county, will be back later this summer with @user up 4 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "146": {
+        "sentence": "@user I suspect that @user may well just prefer to stick to his, erm, principles on this one. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "147": {
+        "sentence": "Is a Eric Holder making 7 figures in the financial industry he protected from prosecution, yet?  Why do Libs love 1%ers?  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "148": {
+        "sentence": "my coworker called me gay because i didn't stare at these girls who came in, SORRY but i respect women and this is why i need #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "149": {
+        "sentence": "Women are shamed if they don't want children, but then told if they want to be payed equally they shouldn't have children at all. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "150": {
+        "sentence": "If you wanna stay home and raise a family, that's cool. But that's your choice and nobody else's. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "151": {
+        "sentence": "Many doctrines have been created so Christians could save face #truth #theology #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "152": {
+        "sentence": "Do #Catholics follow #God's word or this #Pope's ramblings?  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "153": {
+        "sentence": "Way to go Mozambique.  Thank you for recognizing #Equality We should be allowed to make our own choices.  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "154": {
+        "sentence": "I'd still rather have Aaron Hernandez as President than Hillary.  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "155": {
+        "sentence": "#Mission:#Climate @ home > Pass your magazines on to a friend, hospital, library, or nursing home. (by @user #Tip #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "156": {
+        "sentence": "@user including repealing the first amendment. Way to go",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "157": {
+        "sentence": "If we do not act, we will be the generation who knew, but did not move. - @user #CFCC15 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "158": {
+        "sentence": "@user he is still waiting for an answer, instead of wealding his authority to put a stop to it and disobey the government. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "159": {
+        "sentence": "Kudos to the mentality that believes people who are dumb enough to not use protection are 'mature enough' to take care of a baby. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "160": {
+        "sentence": "Reading a mag that has endless pages about how to look on holiday but holidays are the time not to give a fuck. That's the point! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "161": {
+        "sentence": "#ProLifeYouth if you are truly a feminist you would be fighting for the woman's life that is in the womb. #AllLivesMatter #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "162": {
+        "sentence": "Wanna hear the two funniest words in the English language right now?  Feminist fellowship.   Geddit? Fell, ow, ship?   #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "163": {
+        "sentence": "@user He hit the nail on the head. We're (hopefully) on the edge of a paradigm shift on #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "164": {
+        "sentence": "Two hands working can do more than a thousand clasped in prayer. - Madalyn Murray O'Hair #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "165": {
+        "sentence": "Ha ha ha ha Varun Gandhi is great grand son of Nehru. You love his 'Hindu' Brahmin ancestry. Don't you. ;-) Chameleon! @user #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "166": {
+        "sentence": "The most upsetting of all of these however, was when I was greeted with shock and disgust for the fact I have ambition and #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "167": {
+        "sentence": "@user does a vegan diet make you immortal? either way we're all gonna die #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "168": {
+        "sentence": "If the Olympics were 100% feminist, the men's division would be erradicated for \"equality\"  #GamerGate #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "169": {
+        "sentence": "@user I think our country is ready for a female pres, it can't ever be Hillary",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "170": {
+        "sentence": "This #MaritalRape law if misused dont give any scope to men to prove their innocence.Even honest men can be trapped & slaughtered. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "171": {
+        "sentence": "Appropriate that I'd watch the Futurama episode \"Crimes of the Hot\" before the hottest weekend so far this summer. #futurama #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "172": {
+        "sentence": "Y did #randpaul take donations from a #WhiteSupremacy group after shaking hands with black leaders? #BlackLivesMatter #gop #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "173": {
+        "sentence": "How much was Monica getting paid when Bill's burrito squirted sauce all over her pretty blue dress? @user @user #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "174": {
+        "sentence": "Mathew 8:3 \"Jesus reached out his hand and touched the [leper].\" Are you willing to #love the unlovable? #christ #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "175": {
+        "sentence": "That #Putin chap must be extremely #confused, it stuck between 2 old now #ideologies just between you & me! \"Regards D #peace #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "176": {
+        "sentence": "H stands for Holding Back e-mails belonging to #WeThePeople #obstructingjustice #WakeUpAmerica #HillaryLiesMatter #UniteBIue #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "177": {
+        "sentence": "@user I'm just hoping we don't have to resurrect the no H8 for Hillary's second term. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "178": {
+        "sentence": "Feminists are not ugly lol they do make me laugh though. They are the most hypocritical people on the planet #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "179": {
+        "sentence": "On Manila TV,Monday: #Pacquiao appeals to @user -don't execute #MaryJaneVeloso #deathRow #drugTrafficking #Christian",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "180": {
+        "sentence": "What is the purpose of life?\" & \"Why are we here?\" #Islam is providing clear and concise answers for these questions.#islam #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "181": {
+        "sentence": "Take away hatred from some people, and you have men without faith. ~Eric Hoffer #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "182": {
+        "sentence": "Growing up watching David Attenborough is part of the reason I feel the way I do about our planet and my despising of religion. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "183": {
+        "sentence": "@user @user @user @user He is what he is and it doesn't resonate with minority and black voters! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "184": {
+        "sentence": "I have seen feminists disagree by saying \"shut up.\" Aside from simple manners, this treatment of others is befuddling. ~ @user #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "185": {
+        "sentence": "pls don't h8 me my last tweet was OBVIOUSLY a joke #luv #rightsforall #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "186": {
+        "sentence": ".@cooImemegirl Feminists reject (or ignore the fight for) equality when it might hurt women. That's not equality, duh. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "187": {
+        "sentence": "@user because a good percent utilized that wonderful gift of choice (#proChoice). #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "188": {
+        "sentence": "You were alive for up to 9 months before you were bornKills #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "189": {
+        "sentence": "Just because the Supreme Court grants something, doesn't make anything equal. Equality, like anything else, is matter of the heart. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "190": {
+        "sentence": "I guess wanting and trying to make this world a better place for everyone makes me ugly. #feminist #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "191": {
+        "sentence": "#SCOTUS decision on homosex'lity-based \"marriage\" carries as much moral authority as its past decision on Roe v. Wade: #Anti-Truth #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "192": {
+        "sentence": "We can be the generation that ends abortion. I don't care whose toes we step on or who we offend, it's time to put an end to #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "193": {
+        "sentence": "@user The establishment clause sets our country apart and prevents the radical religious zealots from taking charge.  Respect it #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "194": {
+        "sentence": "DEAR FEMINISTS IN GAMING  Respect is earned with hard work, not playing the victim.  #GamerGate #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "195": {
+        "sentence": "@user @user \"@HillaryClinton can't even manage @user and she wants to be @user #lol #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "196": {
+        "sentence": "David Attenborough being interviewed by President Obama is brilliant & fascinating viewing #ForeignCorrespondent #ABC #tunein #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "197": {
+        "sentence": "God blessed you with 100 dollars? AIDS and Ebola are ripping through kids in Africa, but yo black ass can pay your cable bill. GAWD #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "198": {
+        "sentence": "OH NO EQUALITY FOR ALL WHAT SHALL WE DO ?!?!? STOP FEMINIST ASAP #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "199": {
+        "sentence": "#Putin, the last thing the US needs right now is another #Clinton or #Bush in the White house. We're a dynasty now? #Jeb2016 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "200": {
+        "sentence": "@user @user But the Mayor of Baltimore said to give rioters to rioters. #BlackLivesMatter #Except2Democrats #Sanger",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "201": {
+        "sentence": "#Equity #financial #solidarity and #transparency is what #2015text needs says #Fabius at #UN #GA #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "202": {
+        "sentence": "This is the Day that The LORD has made. Let us rejoice and be glad in it!!!! #Sunday #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "203": {
+        "sentence": "#SB724 passes Sen. Judiciary Cmte.This bill is an effort to shame women out of their personal, private medical decision to have an #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "204": {
+        "sentence": "@user @user @user @user The whole #world is supporting you. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "205": {
+        "sentence": "@user those of us that also have a brain will be voting against Hillary... #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "206": {
+        "sentence": "What happened to this world! Attacks in France, Tunisia and Kuwait Kill Dozens!! Is this what you do in Ramadan!!!!? #shameless #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "207": {
+        "sentence": "@user when did God define anything? Right, you are just a bigot trying to stick to your closed-minded agenda. #bigot #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "208": {
+        "sentence": "Yes HRC subject 2 dbl standard Smh Come on @user @user U Knew @user Donations Would b Scrutinized; Spun!",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "209": {
+        "sentence": "@user How could we support it if it was secret??? #NoHillary2016 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "210": {
+        "sentence": "I'm so glad this is Not My Home! #NMH #SCOTUSMarriage #ACA #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "211": {
+        "sentence": "Writing and wondering why ovarian and seminal aren't BOTH synonyms for original? #OppressedByThesaurus #OvariesBeforBrovaries #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "212": {
+        "sentence": "@user Love it. It happens in my world too! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "213": {
+        "sentence": "What the fuck do women even do? I mean seriously they're just useless other than sex.  #womensrights #Feminist #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "214": {
+        "sentence": "Forced reproduction is a human rights violation. #feminism #abortionrights #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "215": {
+        "sentence": "I'm in a better place now that I got some coffee, now time to grow these grassroots   #sctweets #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "216": {
+        "sentence": "I love the smell of Hillary in the morning. It smells like Republican Victory. #TedCruz2016 #MarcoRubio #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "217": {
+        "sentence": "@user maybe random shit happens to everyone regardless of whether or not they have a make-believe friend. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "218": {
+        "sentence": "Pussy Riot: A Punk Prayer  I highly suggest you watch it. Such an amazing documentary. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "219": {
+        "sentence": "Just met an awesome supporter on the CX bus! He said \"Hillary is one strong woman and we need that for our country.\" #FellowsNV #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "220": {
+        "sentence": "Time to go hashtag crazy, then... #Folklore #UKTourism #Britain #Storytelling #Myth #Legend #Equality #Multicultural #Folk #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "221": {
+        "sentence": "(3/3) So when @user tells you MLK was #prolife, they're lying. (Their gullible followers r likely just misinformed). #UniteBlue #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "222": {
+        "sentence": "Therefore confess your sins to each other and pray for each other so that you may be healed. James 5:16 #men #accountability #god #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "223": {
+        "sentence": "Feminists saying they are \"atheists/skeptics\" is quite a contradiction as they worship their own vulva.   #GamerGate #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "224": {
+        "sentence": "Jesus Performed great miracles Some people still could not believe Him. Because they did not believe Him They had no faith Belief is #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "225": {
+        "sentence": "From the fear of being suspected, deliver me, Jesus. #Catholic #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "226": {
+        "sentence": "'Cursed be anyone who takes a bribe to shed innocent blood.' And all the people shall say, 'Amen.'  Deuteronomy 27:25 #dropsmic #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "227": {
+        "sentence": "They know what's best for their health They know what's best for their happiness They know what's best for their well being.. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "228": {
+        "sentence": "RT @user God isn't as interested in what you're doing as He is in who you are becoming. #Bible #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "229": {
+        "sentence": "Interesting in the video she kidnaps and tortures(tying up, confinement, etc) the wife or GF of the evil accountant #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "230": {
+        "sentence": "If you're all about equality, then the unborn babies get an equal chance at life too....#EqualityForTheUnborn #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "231": {
+        "sentence": "They may need to figure out how to get out of school or work that day. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "232": {
+        "sentence": "You support #abortion? Never had an abortion? You'll still have to give account to your Creator for the taking of innocent life. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "233": {
+        "sentence": "At what point do we rename summer \"The Rainy Season\"? #Cdnpoli #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "234": {
+        "sentence": "@user I do a stump speech. It on the stump in the park. attendance mandatory. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "235": {
+        "sentence": "You can look at others with envy or look to God and focus on what He's calling you to become. Dream Kingdom-sized dreams. #Focus #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "236": {
+        "sentence": "@user @user @user Certainly...both Matthew and John were eyewitnesses  Liar   #lyingforjesus #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "237": {
+        "sentence": "Men are dirty & evil yet feminism is happy to take their money via the state in a form of collective prostitution. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "238": {
+        "sentence": "@user @user @user going #FullMcIntosh for only the 737th consecutive time. #SJWLogic #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "239": {
+        "sentence": "@user @user I'm not a Genitalian #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "240": {
+        "sentence": "True faith is belief in the reality of absolute values. ~ William Ralph Inge #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "241": {
+        "sentence": "@user couldn't run his way out of a paper bag let alone beat #HillaryClinton. Go home Chris u r drunk. #ChrisChristie #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "242": {
+        "sentence": "@user And the unborn ARE human lives completely human & alive from conception. Abortion KILLS #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "243": {
+        "sentence": "Climate change is an emergency. Stop denial and start taking steps. #climatehealth #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "244": {
+        "sentence": "The same ppl who think Paul spoke \"for God\" when denouncing gays also think the current Pope does not speak for God. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "245": {
+        "sentence": "Working with artists & culture is key to weave through the efforts we're doing #grassroots #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "246": {
+        "sentence": "Equal pay for equal work? YES. Freedom from the fear of rape and sexual objectification? YES. The 'right' to abort? NO.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "247": {
+        "sentence": "Mind you, if your grandmother was cremated you could give yourself an enema with her ashes @user  #GamerGate #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "248": {
+        "sentence": "Spoke to @user today in NYC. Wow! So smart and impressive!!! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "249": {
+        "sentence": "Equal rights for those 'born that way', no rights for those not yet born. #LiberalLogic #liberalism #life #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "250": {
+        "sentence": "@user says in #PK tht fasting in the name of God is a superstition, but he is fasting during Ramadan and is in Mecca. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "251": {
+        "sentence": "It is our choices that show who we truly are, far more than our abilities. - Albus Dumbledore, Harry Potter  #humanist #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "252": {
+        "sentence": "@user I love a good sale. Money well spent. 2 birds with 1stone. #LoveWins #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "253": {
+        "sentence": "Just give me the attention you never gave anyone else. #ExtremeRules #NepalEarthquake #FreddieGray #RHOAReunion #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "254": {
+        "sentence": "@user No, it shows that liberals should start thinking about the consequences of their actions #polygamy #gaymarriage #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "255": {
+        "sentence": "Could all those who believe in a god please leave. The meeting will now continue for the grown ups only. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "256": {
+        "sentence": "@user As much as they try the notion of ts the 21st century its killing a lot..... #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "257": {
+        "sentence": "@user No Such Thing As An Unforced #ProlifeYouth #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "258": {
+        "sentence": "Being a Humanist means trying to behave decently without expectation of rewards or punishment after you are dead. ~ Kurt Vonnegut  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "259": {
+        "sentence": "If you want #Equality then let ALL the babies live!! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "260": {
+        "sentence": "People who want kids can b prochoice. U don't have to want an abortion to b prochoice. People who had a miscarriage can b prochoice #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "261": {
+        "sentence": "If you regularly base your thoughts on superstitions, you might not be able to think well.  #freethinker #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "262": {
+        "sentence": "@user @user @user \"running your dick sucker\" yes because THAT is the purpose of your mouth lol #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "263": {
+        "sentence": "Never get so busy making a living that you forget to make a life. #Life #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "264": {
+        "sentence": "Catholics should be proud of the 4 God-fearing, Bible believing justices that defended the Faith and our Nation. #SCOTUS #tcot #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "265": {
+        "sentence": "Daily time in God's Word yields lasting freedom. #assurance #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "266": {
+        "sentence": "@user Bless Almighty God, Almighty Holy Spirit and the Messiah. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "267": {
+        "sentence": "Leader of free world. Global navigating. Interacting with the international community. Beyond big crowds. Learned lesson. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "268": {
+        "sentence": "@user @user Thank goodness politicians saw sense and recognised women's rights over their own bodies. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "269": {
+        "sentence": "Hillary flew on private jet to speak to speak about Income & Equality. Dinner plates were $2700.00 ! #EqualityForAll #PJNET #CCOT #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "270": {
+        "sentence": "I really can't stand the Catholic church but I think I have a crush on #PopeFrancis ! Shhhh, don't tell!  #AnimalRights #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "271": {
+        "sentence": "Selfish men everywhere: \"#BirthControlHelpedMe cheat on my wife! But she found out anyway & our marriage was destroyed. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "272": {
+        "sentence": "Good luck @user for #Flight8. You will do it @user ! #solar #solarimpulse #ActOnClimate #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "273": {
+        "sentence": "Good morning. Praise the LORD; For His mercy endures FOREVER!!! #Repent #USA #JesusIsLord #Hallelujah #PraisetheLord #homosexuality #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "274": {
+        "sentence": "She has a brain, a heart, and her own unique DNA, not her mother's. She is alive and human. Please don't kill her. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "275": {
+        "sentence": "#God cares about everything that concerns you, so feel free to talk to Him about anything. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "276": {
+        "sentence": "At the Mass. State House again tomorrow for Planned Parenthood's Sexual Health Lobby Day #ReproductiveJustice #Feminism #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "277": {
+        "sentence": "feminism appeared for ray rice domestic violence but disappear for hope sole's #doublestandards #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "278": {
+        "sentence": "If current trend of constitution making continues, Indigenous peoples would more than Madhesis- Hachhethu #identity #inclusion #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "279": {
+        "sentence": "Jesus Christ is the same yesterday, today & forever! He is the only constant! He's never failed anybody. #faithful #Friend #Father  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "280": {
+        "sentence": "tsgtalexander: GlblWarmingNews And the tooth fairy might be causing kids to lose teeth! #carbontaxscam #Chemtrails #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "281": {
+        "sentence": "@user will not let our enemies take advantage of us like Obama is doing & Hillary will do! @user #NewAmericanCentury #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "282": {
+        "sentence": "Me (in jest): It's a man's world, y'know. Kaitlyn: I'll blow up the world then.  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "283": {
+        "sentence": "I am really proud to be a @user and I want to thank @user for being such a powerful feminist #HeForShe #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "284": {
+        "sentence": "BIBLE EXPO! here at  TRUTHCASTER,COM  Please come. Thanks! #Bible #Expo #Truths #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "285": {
+        "sentence": "@user Exactly what I don't want to see happen in America. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "286": {
+        "sentence": "She*  knows what's best for her* happiness & her* body #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "287": {
+        "sentence": "Today I am grateful for the #reproductiverights that allow so many families to escape poverty. #abvote #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "288": {
+        "sentence": "WH: Motherhood's a Wage Penalty. So we pay em to have kids & we pay em to kill premature babies. WTF's point here libs? #PJNET #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "289": {
+        "sentence": "A changing planet: 4 places where climate change is taking its toll #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "290": {
+        "sentence": "@user Turning it into a racial thing kek #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "291": {
+        "sentence": "If I get killed. Thank @user . I was tweeting mad crap about him.  I don't take it back. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "292": {
+        "sentence": "Sometimes I overheat and want to take off my shirt but can't because of social expectations of people with breasts. ;n; #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "293": {
+        "sentence": "#AskBobby Do you think #HillaryClinton has turned over all of those emails on her private server she destroyed! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "294": {
+        "sentence": "Ever notice how ppl like Cruz  who say they love the Constitution  are always the ones who want to change it? #ACA #GayMarriage #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "295": {
+        "sentence": "IF FEMINISTS WERE HONEST   \"I know men don't have the right kind of thoughts.\"   #GamerGate #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "296": {
+        "sentence": "@user Yes, heard you the first 500 times you tweeted SIX kids. she is probably also #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "297": {
+        "sentence": "One, we are pro life Two, a little bit louder Three, I still can't hear you  Four, more more moreYouth #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "298": {
+        "sentence": "Climate change is a solvable problem but we need to start today. #HHDL80 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "299": {
+        "sentence": "It doesn't matter where you're going -but it does matter- who you are becoming #priorities #process #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "300": {
+        "sentence": "#Feminists can now prove Wage Gap... yet no lawsuits have come forward of women paid less... maybe it doesn't exist.  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "301": {
+        "sentence": "@user Praying is ignorance. There's no God. Loving is what matters & it requires honesty. We must conserve h20! #Drought #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "302": {
+        "sentence": "Sen. Kaine (D-VA) on #SCOTUSMarriage: \"What a great victory! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "303": {
+        "sentence": "@user @user @user  Why not, they lie about everything else, even when confronted with the truth.  #freeallfour #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "304": {
+        "sentence": "Remember back when #CrackerBarrel gave in 2 #PoliticalCorrectness over #DuckDynasty ? #Wakeup #NASCAR  b4 it's to late  #tcot #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "305": {
+        "sentence": "We must provide demonstrated sexual training as a preparation for marriage. From THE COMING WOMAN #sexed #marriage #books #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "306": {
+        "sentence": "WOW.  Why is gay marriage legal but LESBIAN marriage isn't?!  WHAT THE FUCK @user FIX THIS NOW #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "307": {
+        "sentence": "I got it! I got it!   A Hillary accomplishment!   She's managed to stay out of prison despite a 30-year crime spree. #tcot #ocra #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "308": {
+        "sentence": "Water temperature off the Atlantic  coast is in the 80s in June. We are like proverbial frogs in boiling water #climate #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "309": {
+        "sentence": "The worst day of my life so far is here, setting my Nan to rest. Even as a physicist, times like these make you wonder. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "310": {
+        "sentence": "Also the $400,000 \"speaking fees\" #Hillary took from Goldman Sachs for two \"speeches.\" @user #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "311": {
+        "sentence": "Tonight - Academy of Science talk Tech solutions for climate change with Prof. Barry Brook #cantorandballtowers #Canberra #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "312": {
+        "sentence": "#ChristianPrivilege is knowing that only your prayer will be promoted in #abed public #schools like #taber #glendon #ftsask #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "313": {
+        "sentence": "There is POWER in the name of JESUS! Jesus, may the people of north India call upon your name! #missions #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "314": {
+        "sentence": "Coming from a female that was taken away the ability to have children. I still believe women should have the ability to choose. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "315": {
+        "sentence": "@user well they should! Why do you think people in Karachi r dying? because we don't care about our environment! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "316": {
+        "sentence": "@user psst, it can't get anymore equal so....now it is a joke!  #SpankAFeminist  #dontmancriminate  #feminist #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "317": {
+        "sentence": "@user I'm confident that will piss off a few white Anglo-Saxon Protestants!  Keep talking Jeb. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "318": {
+        "sentence": "There are two kinds of people on earth - they, who believe in Magic & Miracles & Myth (Oh my!) & we, who are Rational. Regards, an #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "319": {
+        "sentence": "I am 1 in 3... I have had an abortion #AbortionOnDemand #MenstruationMatters #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "320": {
+        "sentence": "I am a big HILLARY Clinton supporter. My plan is working, poor Donnie doesn't even know. #Trump2016 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "321": {
+        "sentence": "Spent the WHOLE day on my highlight film from my Israel trip...I'll post the link and Instagram the link to it  #ballislife #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "322": {
+        "sentence": "Religion lies on a collective apophenia, but you need certain conditions to keep it on and those are disappearing #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "323": {
+        "sentence": "If I run for office this will be my original logo:          M   #libertynothillary  #HillNo #tcot #UniteBlue #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "324": {
+        "sentence": "How to be a Happy CAMPER? Competency Autonomy Mastery Purpose Engagement Relationships create well being/meaning #100AEUAssembly #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "325": {
+        "sentence": "Congratulations to America for overcoming 1 battle for #equality. Now let's have women&all races treated equally #AllLivesMatter #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "326": {
+        "sentence": "@user @user shhh, go get me an iced tea..... #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "327": {
+        "sentence": "Didn't realize Bob Dole was mentioned in Tupac's \"How do u want it\" #YesterdaysLeaders #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "328": {
+        "sentence": "@user like I tweeted you way back when, #ACA software can be fixed , but GOP strategic mistake of 'repeal' can't be fixed #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "329": {
+        "sentence": "Obama give Americans OVERTIME Pay! Republicans give Americans Welfare Checks! #tcot #UniteBlue #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "330": {
+        "sentence": "President Tong tells story of vulnerability & resilience of #Kiribati, #Maldives & other low-lying states & SIDS #Action2015 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "331": {
+        "sentence": "Hilliary: I provided all work related emails  State Dept: There are work related emails you didn't provide  #Hillaredacted #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "332": {
+        "sentence": "Feminism is nothing more than a cult that closes ranks whenever someone dares question them. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "333": {
+        "sentence": "Thou shall think for ones self. #freethought #freethinker #reality #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "334": {
+        "sentence": "Had a great meeting today with two guys who I know are reading this tweet... Welcome to the team! Excited to expand Team Sobhy!!  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "335": {
+        "sentence": "Questions about the @user report?  #asklancet tweet chat happening now! #actonclimate #ClimateHealth #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "336": {
+        "sentence": "@user Yes, your reasoning is horrible. We were talking about abortion, not death. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "337": {
+        "sentence": "@user he made a careless mistake, she deliberately broke many laws & still lies about it. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "338": {
+        "sentence": "How ironic is it that im sitting in @user & swiping on @user right now? #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "339": {
+        "sentence": "YES! Community policing is answer to rebuilding trust in our communities between law enforcement and the people they serve. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "340": {
+        "sentence": "I called everyone I knew and raised $17,000 from ex-boyfriends - Sen. Klobuchar #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "341": {
+        "sentence": "I'm not sure my schadenfreudes can stand this much tickling. @user @user  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "342": {
+        "sentence": "We're equal to men, and this makes us morally superior to them #fuckfeminism #EqualityForAll #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "343": {
+        "sentence": "@user YES girl you can put almost anything in that joint #Islam #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "344": {
+        "sentence": "My feminist heart is so angry right now, wish I could scream my hate for inequality right now. At the top of my lungs. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "345": {
+        "sentence": "hey @user stop teiggering me with ur man gap on the bus i will fight the patriarchy until ur in jail. ty #Equality2015 #SemST",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "346": {
+        "sentence": "@user Stop promoting @user She is a liar. Just like her impeached husband. #WakeUpAmerica",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "347": {
+        "sentence": "Free market capitalism is America's best friend because of constant pressure to innovate & use resources efficiently. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "348": {
+        "sentence": "It will never get old to hear when Christians lead others to ultimate love & hope! #disciples #share #gospel #JesusChangesEverything #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "349": {
+        "sentence": "This always infuriates me. If I was male would I be asked these questions? would I be stereotyped as a 'bitch', 'cold hearted' or #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "350": {
+        "sentence": "#ProLifeYouth have no chill, and we're dang proud of it. Human rights injustices should never be treated lightly. #prolifegen #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "351": {
+        "sentence": "The far right wing is imploding and they can't understand why. Too funny. #SCOTUSMarriage #pot #healthcare #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "352": {
+        "sentence": "Staying well informed on sexual violence in the news is important yet often leaves me ranting at screen. #rapeculture #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "353": {
+        "sentence": ".@AlphaRomeo223 You are quite mistaken. :) /@dhiggins63 @user #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "354": {
+        "sentence": "@user No. It's absurd to refer to healthcare that saves pregnant people's lives as \"killing. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "355": {
+        "sentence": "@user they make me smile :) #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "356": {
+        "sentence": "One time I said girls don't like being called sluts to a guy and he said \"you can't speak for everyone #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "357": {
+        "sentence": "@user my priority is to address #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "358": {
+        "sentence": "Excellent 'speed-dating' #ethics discussion today in Yr9 class #morality #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "359": {
+        "sentence": "Hillary is on her way to #Baltimore to be their champion. #BaltimoreRiots #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "360": {
+        "sentence": "Downvoting my youtube videos is hateful and sexist! #gamergate #femfreq #radicalbytes #videogame #gaming #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "361": {
+        "sentence": "We all have a duty to protect the sanctity of life...from the first cell division, to the last. #ProtectLife #pjnet #ctot #ccot #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "362": {
+        "sentence": "@user He who wears the shoes knows where it hurts but I'm Pro-life. #TheReadClub #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "363": {
+        "sentence": "This weekend is the Hillary For America Weekend of Action & I hope you'll participate. -L #California #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "364": {
+        "sentence": "those who resist against feminism before us 2016 election, should not be killed. they should be raped to death ... #USElections #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "365": {
+        "sentence": "Hillary claims to be a \"champion\" of the middle class, but @user tax plan cuts the FICA tax, benefiting the middle class. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "366": {
+        "sentence": "because it is settled that [abortion] is constitutional, it necessarily follows that there must be a means of carrying it out. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "367": {
+        "sentence": "STOP! Hold your peace and allow the All Powerful God time to fight the battle. Then, \"You Win!\" #believe #truth #hope #ButGod #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "368": {
+        "sentence": "Ok now how about we handle up on something just a little more important.....like MURDER   #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "369": {
+        "sentence": "Rethink your beach clothes. Bc it may oppress some people!! #thisoppresseswomen #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "370": {
+        "sentence": "@user Great job on @user #Scotus should have been eliminated 41 years ago when they called for the murder of children. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "371": {
+        "sentence": "Thank you @user for getting out there yesterday and highlighting  one of the most important issues we are facing. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "372": {
+        "sentence": "Hillary needs to go to a Sheetz gas station after 10 pm to see the real America. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "373": {
+        "sentence": "Hey first-world country white women bitching about gender inequality, you're going to be fine #killallmen #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "374": {
+        "sentence": "#HillaryClinton has yet to release @user donors... Public deserves disclosure. #Scandals #lies #Clintons #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "375": {
+        "sentence": "#SignsYoureInTheUSA You are attacked by feminists who labels you the patriarchy for cooking sunny side up eggs  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "376": {
+        "sentence": "Norman Hsu illegally donated $850,000 to @user there is evidence he worked for China.  White House for sale.  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "377": {
+        "sentence": "@user @user is not qualified b/c he eats $82,000 in snacks & b/c of D corruption of #Bridgegate  A BIG FAT BULLY! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "378": {
+        "sentence": "@user @user @user Disgusted to see you were selling DVDs of 'Fifty Shades of Grey in your Chillingham Road branch #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "379": {
+        "sentence": "If you don't feel the need for God/Love, then you don't desire God.  #truth #love #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "380": {
+        "sentence": "So, I'm following @user lead & embracing the term #badfeminist. I'm too far from perfect and still learning. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "381": {
+        "sentence": "@user Awesome video!  Vote for Chelsea's mom. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "382": {
+        "sentence": "@user @user  The Snow is melting? #TCOT #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "383": {
+        "sentence": "Oh: Watching the #news re #Greece currently, it's ([all]) #relative re #why I'm here! Re's D #peace #GMS #Democracy #Goal??? #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "384": {
+        "sentence": "RT @user .@giannaberettamo @user @user Happy feast of St. Gianna Beretta Molla! May she pray for us! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "385": {
+        "sentence": "Only in a SEXIST AS FUK world would we question the \"qualifications\" of a former SECRETARY OF STATE. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "386": {
+        "sentence": "The owner of Univisin, donated as much as $25 million to the Clinton Foundation, his wife sits on its board #Univision #Trump #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "387": {
+        "sentence": "We're out here in G-town, and where are you  #sctweets #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "388": {
+        "sentence": "@user @user @user if men could get pregnant things would change pretty quickly! #BackOff #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "389": {
+        "sentence": "Took God, discipline & tobacco out, made ^airtight & filled homes w/^CO2 cuz of energy & climate lies. Evil & energy use soared. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "390": {
+        "sentence": "Every time you respond to something that frustrates you, you let it steal away your time and happiness. #EasyWeightLoss #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "391": {
+        "sentence": "@user 100,000 (estimated) ozzie abortions of vulnerable, unwanted \"unlife\"  right there. Value & Respect life. #deathpenalty #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "392": {
+        "sentence": "So glad @user has announced his candidacy - fits right in with all the other \"qualifies\" republicans on the list. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "393": {
+        "sentence": "@user amazing show in Leicester tonight, best comedy show I've ever seen, incredible! #upgradeyourself #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "394": {
+        "sentence": "@user @user Great news to arrest a regulatory agency's flagrant over reach. Pathetic how little #EPA knows of #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "395": {
+        "sentence": "I like how I'm banned from the FFAF(Freedom from Atheism Foundation) on Facebook. I guess I was too harsh in my comments.. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "396": {
+        "sentence": "Sending u gay bear love from Chicago @user #HillaryMyPresident #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "397": {
+        "sentence": "@user @user She's the animal!! She's also a sellout!!! Ppl that vote for her are sellouts!! #NoHillary2016 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "398": {
+        "sentence": "You want to hear something really ugly, 1 in 5 women will be sexually assaulted in their time in college #MisogynyIsUgly #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "399": {
+        "sentence": "#GOSPELBEAT RT TheKurtCarr: There's NOBODY like our God! He's the GREATEST Power! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "400": {
+        "sentence": "People think because I'm a feminist I hate men. No I'm a feminist, I believe in equality for all. #EqualityForAll #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "401": {
+        "sentence": "Great college training in Stevens Point today!gen #WRTLCollege #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "402": {
+        "sentence": "Would that the rest of #us were able to escape from #Clinton as well #ClintonCorrectional #HillaryClinton #escapeClinton #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "403": {
+        "sentence": "The desire to reach for the stars is ambitious. The desire to reach hearts is wise.  Maya Angelou #wisdom #truth #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "404": {
+        "sentence": "How can you be female and not be a feminist? Like do you not care about your rights as a women or what? #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "405": {
+        "sentence": "Because I'm against common core, common crooks and common lies! #NoHillary2016 #StopHillaryClinton2016 #WhyImNotVotingForHillary #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "406": {
+        "sentence": "Like the govt. is literally taking away your right to live your own life by defunding right now #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "407": {
+        "sentence": "If you seek nothing but the will of #God, He will always put you in the right place at the right time. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "408": {
+        "sentence": "RT @user Thank you lord for such a beautiful Sunday :) truly blessed. #Blessed #church #me #jeremysumpter #Love #HAPPINES... #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "409": {
+        "sentence": "If you don't want your kid, put it up for adoption. #sorrynotsorry",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "410": {
+        "sentence": "Fossil fuel divestment won't necessarily stop climate change but it is a step in the right direction. #keepitintheground #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "411": {
+        "sentence": "The default scientific position is skepticism. #tcot #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "412": {
+        "sentence": "@user @user   they delight in their abominations;--Isaiah 66:3 #JadeHelm15 #science #Revelation21:8 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "413": {
+        "sentence": "I can't believe some of the reasons people say they need feminism. I need my dog for half of the same reasons.  #antifeminist #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "414": {
+        "sentence": "Anita #Sarkeesian - living the damsel in distress trope. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "415": {
+        "sentence": "I refuse to let people like you shame and insult women for accessing healthcare. Sorry. Just no.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "416": {
+        "sentence": "RT @user Faithfulness actually means 'full of faith'. Beyond service and commitment, your heart shld be full of faith. #RWAtl #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "417": {
+        "sentence": "You stick in the postcode on where you want to go and God will set the SatNav onhow to get there @user  @user #Destiny #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "418": {
+        "sentence": "If the sexes had equal intellectual abilities the collective inferiority complex of feminism would not be necessary. #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "419": {
+        "sentence": "so i guess the new definition of ugly is believing in equal rights... LET ME BE UGLY THEN #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "420": {
+        "sentence": "#ProLifeYouth know that human life = human life, inside the womb or out. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "421": {
+        "sentence": "@user @user @user @user In this context, to all practical extents and purposes? It means #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "422": {
+        "sentence": "@user #freedom_justice_equality_education for innovation and development to make #happy_life i Utopia #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "423": {
+        "sentence": "Does Hillary really need to run this country? Could we just make her president of the Bingo club at Shady Pines?  #tcot #p2 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "424": {
+        "sentence": "@user @user @user @user @user @user @user @user @user He cool, but NO #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "425": {
+        "sentence": "there's someone once told me - girls have to be quiet -, i've told him: really? . and i never been quiet since then. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "426": {
+        "sentence": "@user @user and most Islanders have different definitions of \"timely access\". #irony #peipoli #peivotes",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "427": {
+        "sentence": "The moment you know you've won as a wife.  You put out and he gets up to make his own sandwich. #winning #yvrmoms #funny #joke #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "428": {
+        "sentence": "I have been crucified with Christ & I no longer live, but Christ lives in me. -Galatians 2:20 #HolyBible #TeamJesus #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "429": {
+        "sentence": "I am just as much a feminist as any pro-choicer. I simply carry my beliefs to their logical conclusion. #faminism #YesAllWomen #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "430": {
+        "sentence": "#feminists gave women the right to vote. #feministsareliars Nevermind 2/3 of men that voted to give them that right. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "431": {
+        "sentence": "Thoughts go out to family who have lose someone in Tunisia shooting . So glad they shot him down on the spot! #terrorist #Tunisia #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "432": {
+        "sentence": "@user she ain't no ways tired of being a dumbass #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "433": {
+        "sentence": "RT @user If you know that God's hand is in everything, you can leave everything in God's hand. Rest in Him. #peace #rest #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "434": {
+        "sentence": "I will say it again: only a low self esteem person will be oppressed by bikini/models ads. Get help #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "435": {
+        "sentence": "U don't have to be a religious to be pro-life. All u have to believe is that every life is sacred #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "436": {
+        "sentence": "@user @user Let's hope the VOTERS remember! #HillNo",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "437": {
+        "sentence": "@user @user I'm glad that you will now slice all round.  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "438": {
+        "sentence": "Lol what's so ugly about wanting to be equal? #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "439": {
+        "sentence": "The single biggest stimulus the economy can have is equal pay. - Gloria Steinem #alaac15 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "440": {
+        "sentence": "Your life, your body, your choice.  #womenshealth #womensrights #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "441": {
+        "sentence": "Drought effects spreading in western NorAm and BC Gov't will destroy prime farmland to enable more #LNG #SiteC #bcpoli #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "442": {
+        "sentence": "Let us offer through Jesus a continual sacrafice of praise to God, proclaiming our allegiance to his name.  Hebrews13:15NLT #God #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "443": {
+        "sentence": "Progress for #AfricanAmericans check. Progress for #Gay people check. Progress for #Women. Waiting waiting waiting.... #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "444": {
+        "sentence": "@user What #Bernie2016 has done is work for DECADES on behalf of the American people not the corporatocracy who own corrupted #SemST",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "445": {
+        "sentence": "Come visit me at the Jefferson County Fair! Representative Curt Hanson will tell a joke and I'll tell a story about why vote #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "446": {
+        "sentence": "@user maybe that's what he wants #SemST",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "447": {
+        "sentence": ".@msimire says children, women, elderly people especially at risk to health impacts of #ClimateReporting2015 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "448": {
+        "sentence": "I don't want the Government spying on me, I want God doing that. #bible #god #tcot #p2 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "449": {
+        "sentence": "Would you wanna be in a long term relationship with some bitch that hides her emails, & lies to your face? Then #Dontvote #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "450": {
+        "sentence": "@user -there should be a \"stigma\" to butchering pre-born children - its a horrendous crime against humanity.  #murder",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "451": {
+        "sentence": "@user @user She is as bad or worse possibly than #Obama and she will continue to break laws as if she is invincible. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "452": {
+        "sentence": "Most people say that it is the intellect which makes a great scientist. They are wrong: it is character. ~ Albert Einstein  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "453": {
+        "sentence": "@user it's not always the guys job. #equality #SemST",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "454": {
+        "sentence": "Don't get it twisted. A major presidential candidate using her first policy speech to talk about mass incarcertaion. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "455": {
+        "sentence": "Second heatwave hits NA NW popping up everywhere, and floods too, record wildfires in canada, what a mess,  time up! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "456": {
+        "sentence": "Very simple: the Clinton's are corrupt. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "457": {
+        "sentence": "Religion is like a booger on the face of the earth. Atheists have the tissues.  #church #god #pray #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "458": {
+        "sentence": "I hope no one is hurt. #WhoIsBurningBlackChurches #EndRacism #LoveWins #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "459": {
+        "sentence": "My vote is definitely for Hillary. I don't want Bush's dumb ass. Don't want Trump either.  #HillaryClinton #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "460": {
+        "sentence": "@user @user It should be illegal for an employer to discriminate against their workers. #EqualityForAll #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "461": {
+        "sentence": "Everything abt @user is BOGUS. Her issues, her history, her #Iowa trip, her #Twitter followers, her campaigning #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "462": {
+        "sentence": "links in sauga gotta stop chincing girls and taking away that extra bit #iknowyoudoit  #equality #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "463": {
+        "sentence": "@user You have proven your dishonesty once again in flip flopping on this issue. People know you were opposed before. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "464": {
+        "sentence": "If being a mother's womb isn't safe I guess neither are churches; specifically black ones #WhoIsBurningBlackChurches #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "465": {
+        "sentence": "words are meant to trigger strong emotional responses as well as to the medical inaccuracies & misogyny.. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "466": {
+        "sentence": "Papa God, i pray that You shower me with more patience.  #worththewait #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "467": {
+        "sentence": "Meme on like it's the last Reddit thread on Earth. #AgeofUltron #lifeadvice #protip #propeller #propane #andpropaneaccessories #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "468": {
+        "sentence": "A #kingdom has a particular #culture, a way of doing things (Ed Welch). #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "469": {
+        "sentence": "A nation that kills its own children is a nation without hope. -Pope Saint John Paul II #ProLifeYouth #AllLivesMatter #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "470": {
+        "sentence": "All the people who support abortion, to bad their parents didn't practice that \"right\"  #YesAllWomen #UniteBlue #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "471": {
+        "sentence": "The best way to spot religions is to see how often they get offended by ideas & crticism. Feminism ranks very high. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "472": {
+        "sentence": "Can @user use $866,615 of jet fuel on His #EarthDay trip to Florida? YES HE CAN!!! -mao @user #FAIL #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "473": {
+        "sentence": "I pray for a hedge of protection around my mind, body, finances, possessions, and family in the name of Jesus. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "474": {
+        "sentence": "I always joke about anything political bc if I were serious I'd end up offending people and not realize it. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "475": {
+        "sentence": "Everyone is busy building their bank accounts but one day that paper won't help you during massive natural calamities. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "476": {
+        "sentence": "@user yeah! I don't need feminism as I like it when my boyfriend chips in on food shops.Also I am too pretty.obvs #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "477": {
+        "sentence": "@user make their own decisions doesn't mean you need to harass me . Goodbye now. #freedom #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "478": {
+        "sentence": "I just want my dog to stop eating the trash #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "479": {
+        "sentence": "@user says he wants carbon fund to be spent on public transportation and renewable energy. #ejlive #ableg #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "480": {
+        "sentence": "#SupremeCourt  is on a roll this week, did they just discover #coffee or something?? #MarriageEquaility #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "481": {
+        "sentence": "Hillary Clinton vs. Bernie Sanders primary will be like the brawl over applesauce at the retirement home. #ReadyForHillary #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "482": {
+        "sentence": "Macro problems face us all, but people focus on micro problems because they are within our immediate power to fix #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "483": {
+        "sentence": "I want to go back in time to when men and women couldn't appear in the same yearbook as each other #old school #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "484": {
+        "sentence": "The Christian is not defined by the absence of sin, but by the presence of repentance. @user #gospel #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "485": {
+        "sentence": "RT @user So #SpankAFeminist is sooooo horrible but #killallmen is perfectly fine ! I see how it is!! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "486": {
+        "sentence": "@user afterwards can they call @user and advise him he needs to act on #auspol #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "487": {
+        "sentence": "So #Christian s...  Without beaches what is your God going to make sand people out of?  #RisingSeaLevel #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "488": {
+        "sentence": "You don't have to be a lawyer to know the Clintons violated ethics rules. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "489": {
+        "sentence": "@user i don't follow the news, is there a new law that ALL gay people have to get married? I'm against that! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "490": {
+        "sentence": "Forgive #CherylRios of her stupid comments about women being president. She will blame it on that time of the month anyways. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "491": {
+        "sentence": "the #KarachiHeatWave death toll climbs to 1210 deaths in 5 days #carbonemissions #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "492": {
+        "sentence": "If you support @user you are supporting another term of the policies of George W Bush. #democrats #mepolitics #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "493": {
+        "sentence": "#PeoplesDebate Juvenile hysterics from that woman. Killing babies is bodily autonomy? People dying of neglect but lets have #VinB #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "494": {
+        "sentence": "Sweat, killed and cut up his victim, extreme deadbeat parents do the same to innocent babies by abortion, #scotusabortion #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "495": {
+        "sentence": "#Hillary, Here's one Christian whose religion views will never \"adapt\" to include abortion. Abortion is murder. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "496": {
+        "sentence": ".@cooImemegirl @user Women don't understand men's plight and so shouldn't force men into fatherhood w/o consent. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "497": {
+        "sentence": "WORLDWIDE R.E. Agents! - Support a ProLife Group (U-choose) at NoCost ProLifeRealEstate@Yahoo.com #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "498": {
+        "sentence": "@user @user @user @user @user Hypocrisy: saying #LoveWins while supporting #QuitKillingGirls #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "499": {
+        "sentence": "@user but it's ok. at least it's only yo your hand that smells like dick #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "500": {
+        "sentence": "@user WOW, she's one to talk #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "501": {
+        "sentence": "#Pretty.#Young #Thing. Catchy MJ song/ perfect summary of discourses surrounding professional #female #disempowerment. #gender #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "502": {
+        "sentence": "@user @user categorizing homelessness as a \"job\". #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "503": {
+        "sentence": "Women should come with a money-back guarantee. If this doesn't work out because you're a dumb bitch I should get my money back. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "504": {
+        "sentence": "RT @user \"Ask and it will be given to you; seek and you will find; knock and the door will be opened to you. -Matt 7:7 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "505": {
+        "sentence": "Angels of God pray for us, direct our steps, and protect us from all evil as we strive to do God's will in our daily lives. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "506": {
+        "sentence": "@user @user @user Hillary's new Campaign Slogan:  HILLARY - NOTHING TO HIDE EXCEPT THE TRUTH !!!  #TCOT #CCOT #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "507": {
+        "sentence": "At 2C increase we're expecting 20-30% species at risk of #extinction Rosina Bierbaum #CambioClimtico #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "508": {
+        "sentence": "Prophet Muhammad said: \"Exchange gift for it will increase your love towards one another.\" #islam #world #Quran #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "509": {
+        "sentence": "@user @user @user @user           /gags Dat face. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "510": {
+        "sentence": "How can I be a more feminist doctor? What issues do we get wrong as doctors? #HeForShe #Feminist #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "511": {
+        "sentence": "#Mission:#Climate @ home > Move your thermostat down 2C in winter and up 2C in summer #Tip #DoYourPart #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "512": {
+        "sentence": "@user ...about the millions of aborted children? Lets fix this too #LoveWins #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "513": {
+        "sentence": "@user @user @user unfortunate how USA refuses to take seriously damage we're responsible for #SaveTheEarth  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "514": {
+        "sentence": "I suspect Hillary's Scooby Doo tour is being used as a distraction from ServerGate et al.  #NoObamaThirdTerm #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "515": {
+        "sentence": "Is there a gas that increases self-mutilation (tattoos, piercing, drugging, over-eating, & suicide) & violence? #waleg #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "516": {
+        "sentence": "they opened a blenders in the vhs GIRLS bathroom today! #TheMoreYouKnow #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "517": {
+        "sentence": "I guess what I am begging for at this point, is like, some really sexist views.. I know they are out there#FeministsAreUgly #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "518": {
+        "sentence": "We Aren't The Dinosaurs, We're The Asteroid. #earth #extinction #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "519": {
+        "sentence": "#HowToSpotAFeminist?-> 3 Feminists believe in rape culture instead of their erotomania + delusions of persecution.   #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "520": {
+        "sentence": "Men can no longer look at women's boobs, tattoos, or even look them in the eyes.  Soon: mandatory castration for all males. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "521": {
+        "sentence": "Dear #seattleweather please stay exactly how you are right now. #thismorning #okaythanksbye #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "522": {
+        "sentence": "Bernie or Hillary? Prefer Bernie but Hillary fine. Either way, Dems gotta stand together in 2016. #FeeltheBern #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "523": {
+        "sentence": "Your physical appearance doesn't define your worth.People should be heard whether theyre conventionally attractive or not. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "524": {
+        "sentence": "@user That is one of the most INSANE and DELUSIONAL quotes I've ever seen.  #tcot #tlot #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "525": {
+        "sentence": "@user  It's very cool, but it's not evidence for any #god. Is that what you're implying?  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "526": {
+        "sentence": "When you abort a baby, you don't just abort one person ...you abort generations. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "527": {
+        "sentence": "the time for gender equality is NOW! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "528": {
+        "sentence": "Salah should be prayed with #focus and #understanding. #Allah warns against #lazy prayers done just for #show Surah Al-Maoon 107:4-6 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "529": {
+        "sentence": "@user @user excellent speech! Well done. showed ur video to Birdie,she is ready to be part of the change. #rise #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "530": {
+        "sentence": "@user @user the library, quit attempting 2 hurt others just so they'll think the way u do #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "531": {
+        "sentence": "My teacher today basically said that embroyo's are nothing but skin + blood & that abortion was fine. #smartlady",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "532": {
+        "sentence": "I think it's funny people think Bernie can take on Hillary and Bill #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "533": {
+        "sentence": "Imagine living a life where you don't get credit for everything you did well but got the blame for everything you did wrong. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "534": {
+        "sentence": "People aren't 'pro-life' they're 'pro-birth'. When a mother can't provide what happens then? #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "535": {
+        "sentence": "God wouldn't invest His anointing in your life if he wasn't going to bless you. #GOTFAITH #SAYYES #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "536": {
+        "sentence": "Watching teen mom and watching Farrah be a bitch makes me believe in abortion that much more. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "537": {
+        "sentence": "We cant deny it, its really happening.  #SemST",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "538": {
+        "sentence": "Last week a man made a U turn and drove the wrong way on a one way street to tell me about my body.  #catcalling #streetharassment #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "539": {
+        "sentence": "#DonRients: people aren't just killed by guns.  9 people died and that's sad.  But how many die daily from #abortion? #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "540": {
+        "sentence": "The world is waking up to the fact that killing babies is wrong. No matter what. #ProLifeYouth #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "541": {
+        "sentence": "I see more and more people each day question God's work and why he does things. If you believe, you shouldn't have any questions. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "542": {
+        "sentence": "@user you realise that you have just painted \"all\" men with the same brush. So \"wilfully ignorant\" could describe you! #fail #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "543": {
+        "sentence": "to all the girls who ' always wear their invisible crown '  I 'always carry a gun '  #Lionesses #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "544": {
+        "sentence": "@user No, U want 2 limit the doctor's choice & force him/her to help w/ abortions. I want to protect life & human dignity. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "545": {
+        "sentence": "RT @user Nothing like dudes joking about molesting me right to my face... #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "546": {
+        "sentence": "We need to work with confidence, transparence and guided by consensus @user at @user event on #action2015 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "547": {
+        "sentence": "Come out of every circle of limitation and affliction in Jesus' Name. #solutionnight #goodthing #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "548": {
+        "sentence": "@user @user I'm done with the convo. But before I go. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "549": {
+        "sentence": "Weeping may endure for a night but JOY comes in the morning. You may be going through a midnight hour-but morning is coming! #God #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "550": {
+        "sentence": "U.S. Should hold referendum prior to Paris talks to gauge American support for dealing (hopefully leading) on #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "551": {
+        "sentence": "@user , before we can defeat ISIS we first must defeat #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "552": {
+        "sentence": "On my way to Sweden! @user #womangolf #letsgooo #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "553": {
+        "sentence": "Goldstein is the #SanFrancisco City Archivist, she asks \"Where are the women in the history of our city?\" #alaac15 #archives #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "554": {
+        "sentence": "Radios r filled with feminist and rape propaganda. Feminism is alive n well in Malaysia. Their rape guilt tactics won't silence me #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "555": {
+        "sentence": "Since now the LGBT community received equal rights now it's time to give equal rights to the unborn community! #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "556": {
+        "sentence": "@user Kudos to these young people! Next generation of activists! #OnlyOneEarth #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "557": {
+        "sentence": "@user Thanks to anti-choicers, women dealing with this may also face prosecution. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "558": {
+        "sentence": "1/5\"And the heaven We created with might, and indeed We are (its) expander.\" (Quran (51:47) #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "559": {
+        "sentence": "#Transpregnancy #transgender is a major reason why scientists can't find a cure to #cancer #aids #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "560": {
+        "sentence": ".@gailtalk @user Of course it was. She'll be handled every step of the way. They can't risk her unscripted. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "561": {
+        "sentence": "A nation that kills it's own children is a nation without hope. -Pope Saint John Paul II #ProLifeYouth #AllLivesMatter #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "562": {
+        "sentence": "#ThingsYouDontSayAsAPolitician  I don't feel no ways tired. Go to the back of the line. What difference does it make?  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "563": {
+        "sentence": "Hillary's campaign raised $45 million  91% of all donations were $100 or less  This is a record. Beating Obama's record in '11 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "564": {
+        "sentence": "And the working american tax payer keeps on paying for the unethical liberals who want to destroy this great country of ours. #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "565": {
+        "sentence": "#POTUS seals his legacy w/ 1/2 doz wins. The #GOP agenda? STILL!! Repeal #Gun laws & #Obamacare Ban Access 2 #TotalLosers #NoIdeas #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "566": {
+        "sentence": "Before I formed you in the #womb I knew you. #prolifegen #prolifeyouth #God #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "567": {
+        "sentence": "It's hard being a woman, constantly annoyed by things that don't really matter on the grand scheme of things. Wish I was a man #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "568": {
+        "sentence": "Tip for protesters everywhere: your goal is to change the minds of rational adults, not to scar the minds of little kids. #PGH #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "569": {
+        "sentence": "Contempo Qiwaamah:longer paid maternity leave,flexi working hours,on-site childcare,breastfeeding/breastpumping rooms,equal pay #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "570": {
+        "sentence": "@user  #freedom_justice_equality_education for innovation and development to make #happy_life i Utopia #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "571": {
+        "sentence": "@user What a load of crap. Dressing appropriately for the office is \"sexist\"? Grow up. #YesAllWomen #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "572": {
+        "sentence": "We should not deny the basic human right to life for unborn babies. #LifeWins #EndTheDiscrimination #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "573": {
+        "sentence": "@user She would have to have a conscious to be haunted. @user #killary #Marxism  #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "574": {
+        "sentence": "were even is the clifford on a Virginia? #stophidingit #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "575": {
+        "sentence": "RT @user Are y'all #TexasTech #RedRaiders ready for #MarcoRubio in #2016 #TTU #TexasTechUniversity #Rubio #Texas #N... #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "576": {
+        "sentence": "If my body is the only way you can live and I don't want that I have the right to dismiss you. I don't know why that's a problem #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "577": {
+        "sentence": "Equal rights for all @user Except for the unborn?? #ycot #overturnRoe #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "578": {
+        "sentence": "@user @user Canada alone needs 2 invest $60 billion a year, paid for by efficiency #cdnpoli #environment #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "579": {
+        "sentence": "Can anyone name the jobs #HillaryClinton has been responsible for creating.. Even her security is an entitlement... #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "580": {
+        "sentence": "@user The guy w/ the #Benghazi sign has guts Loveit #NoHillary2016 #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "581": {
+        "sentence": "@user Women are not a demographic, we are at least 50% of the nation. So a woman is no more symbolic than a man #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "582": {
+        "sentence": "i wish people would understand that true feminists want equality for everyone (even men) not just girls . #SemST",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    }
+}
