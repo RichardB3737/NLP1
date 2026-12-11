@@ -1,8 +1,8 @@
 ---
 layout: default
 title: Blog
-ref: blog
-permalink: /blog/
+ref: 2026-12-11-group2
+permalink: nlp1/2026/_posts/
 ---
 
 <div>

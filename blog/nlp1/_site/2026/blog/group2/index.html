@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    
+    
+    <!-- Non social metatags -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="theme-color" content="#157878">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    
+    
+    
+    <title>Taking a Stance Against Model Complexity</title>
+    
+    
+    <!-- jekyll-seo-tag -->
+    
+    
+    <link rel="canonical" href="http://localhost:4000/nlp1/2026/blog/group2/">
+    
+    
+    <link rel="alternate" type="application/rss+xml" title="NLP1" href="http://localhost:4000/nlp1/feed.xml">
+    
+    
+    <link rel="shortcut icon" href="http://localhost:4000/nlp1/favicon.ico">
+    
+    <meta name="robots" content="noarchive">
+    
+    <!-- <link rel="alternate" media="only screen and (max-width: 640px)" href="">
+        <link rel="alternate" media="handheld" href=""> -->
+        
+        
+        <link rel="stylesheet" href="http://localhost:4000/nlp1/assets/css/style.css?v=c336e637e64413e09140aad6433c3941ca384bc3">
+    </head>
+    <body>
+        
+        <header class="site-header" role="banner">
+
+  <div class="wrapper">
+    
+    
+
+    
+      <a class="site-title" href="http://localhost:4000/nlp1/">NLP1</a>
+    
+
+    
+      <nav class="site-nav">
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <label for="nav-trigger">
+          <span class="menu-icon">
+            <svg viewBox="0 0 18 15" width="18px" height="15px">
+              <path fill="#424242" d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.031C17.335,0,18,0.665,18,1.484L18,1.484z"/>
+              <path fill="#424242" d="M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0c0-0.82,0.665-1.484,1.484-1.484 h15.031C17.335,6.031,18,6.696,18,7.516L18,7.516z"/>
+              <path fill="#424242" d="M18,13.516C18,14.335,17.335,15,16.516,15H1.484C0.665,15,0,14.335,0,13.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,12.031,18,12.696,18,13.516L18,13.516z"/>
+            </svg>
+          </span>
+        </label>
+
+        <div class="trigger">
+          
+            
+            
+          
+            
+            
+          
+            
+            
+              
+                <a class="page-link" href="http://localhost:4000/nlp1/past/">Past editions of NLP1</a>
+              
+            
+          
+        </div>
+      </nav>
+    
+  </div>
+</header>
+
+        
+        
+        
+        
+        
+        
+        <section class="page-header">
+            <h1 class="project-name">Taking a Stance Against Model Complexity</h1>
+            <h2 class="project-tagline"></h2>
+            
+            
+            <!-- Post tagline -->
+            
+            <h2 class="project-date">
+                <time datetime="2026-12-13T00:00:00+01:00" itemprop="datePublished">
+                    
+                    Dec 13, 2026
+                </time>
+                
+                
+                • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span itemprop="name">Group 2</span></span>
+                
+            </h2>
+            
+            <!-- End: Post tagline -->
+        </section>
+        
+        <section class="main-content">
+            
+            <article itemscope itemtype="http://schema.org/BlogPosting">
+
+  <!-- <header class="post-header">
+    <h1 class="post-title" itemprop="name headline">Taking a Stance Against Model Complexity</h1>
+    <p class="post-meta">
+      <time datetime="2026-12-13T00:00:00+01:00" itemprop="datePublished">
+        
+        Dec 13, 2026
+      </time>
+      
+        • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span itemprop="name">Group 2</span></span>
+      </p>
+  </header> -->
+
+  <div itemprop="articleBody">
+    <h1 id="which-tweet-supports-legalising-abortion">Which tweet supports legalising abortion?</h1>
+
+<p>Consider two fictional tweets:<br />
+“I support legalising abortion and oppose banning it.”<br />
+“I oppose legalising abortion and support banning it.”<br />
+Swap two verbs and the author changes sides. Yet classifiers with a bag-of-words approach would give both tweets the same answer.</p>
+
+<p>This is why we, group 2, asked when more complex models improve stance detection and how the way we represent a tweet limits what they can learn.</p>
+
+<p>We used 4,163 English tweets from TweetEval, which adapted the SemEval-2016 stance dataset (Barbieri et al., 2020; Mohammad et al., 2016). The five subsets were legalising abortion, atheism, climate change as a genuine concern, the feminist movement and Hillary Clinton. Each label indicates support (FAVOR), opposition (AGAINST) or no clear stance (NONE) towards the target. Unlike sentiment, stance depends on what the opinion is directed towards. To make the most of limited data, we pooled training and validation tweets for five-fold cross-validation. We held out 1,249 test tweets.<br />
+Only 15 of the 395 climate tweets in our pool were labelled AGAINST (Figure 1). A classifier could miss all 15 and still reach 96.2% accuracy on that topic if it classified every other tweet correctly.</p>
+
+<p><img src="/nlp1/assets/blog/2026/group2/image1.png" alt="Dataset" />
+<em>Figure 1. Distribution of stance labels across the five targets in the combined training and validation pool.</em></p>
+
+<p>Accuracy can therefore be misleading. We also report macro-F1, which gives equal importance to each stance class regardless of how frequently it occurs.</p>
+
+<p>Even after we removed the dataset tag #SemST, 60% of tweets contained a hashtag. We trained a byte pair encoding (BPE) tokeniser (Sennrich et al., 2016) with 1,000 vocabulary entries so rare hashtags could share subwords.</p>
+
+<p>We encoded each tweet using token indicators, bag-of-words counts or TF-IDF weights. All three ignore order. Swapping “support” and “oppose” leaves every feature unchanged. An extra layer can’t recover which verb goes with “banning”.</p>
+
+<p>A multilayer perceptron (MLP) with one hidden layer had the highest mean accuracy for every representation. With token indicators, accuracy went from 57.0% for logistic regression to 59.7% with one hidden layer, then dropped to 59.1% with two (Figure 2).<br />
+We treated accuracy differences within half a percentage point as practically equivalent (Benavoli et al., 2017). For token indicators, our Bayesian comparison put the posterior probability of an improvement exceeding this threshold at 96% for the first hidden layer and 25% for the second. We used one five-fold split, fitted BPE before cross-validation and saw convergence warnings for logistic regression. Validation tweets could therefore influence the vocabulary, and logistic regression may not have reached its optimum.</p>
+
+<p><img src="/nlp1/assets/blog/2026/group2/image2.png" alt="Models" />
+<em>Figure 2. Cross-validation accuracy across feature representations and model depths. Error bars indicate one standard deviation.</em></p>
+
+<p>To understand these mistakes, we used LIME, which estimates how individual words contribute to a model’s prediction by perturbing the input (Ribeiro et al., 2016). All three models using token indicators misclassified this climate tweet:</p>
+
+<p>If we touch #Antarctica for one more #reason other than to #research the #impact of us we would be #insane! #Democracy #Goal?</p>
+
+<p>In all three LIME explanations for this tweet (Figure 3), “Democracy” had a negative weight for the correct label, FAVOR. That word alone says little about the writer’s climate stance. This suggests that all three models may rely on a misleading cue, although LIME cannot establish that this word alone caused the errors.</p>
+
+<p><img src="/nlp1/assets/blog/2026/group2/image3.png" alt="LIME" />
+<em>Figure 3. LIME explanations for the FAVOR class of a misclassified climate change tweet across three model architectures.</em></p>
+
+<p>Sobhani et al. (2016) improved stance F1 on four of these five targets by adding embeddings to n-grams. Would it matter whether we averaged pretrained Twitter embeddings or let an LSTM read them in order?</p>
+
+<h1 id="adding-meaning-to-words">Adding meaning to words</h1>
+
+<p>Here, we built upon our previous approach by introducing pretrained 100-dimensional Twitter GloVe embeddings (Pennington et al., 2014), which represent words based on their co-occurrences.</p>
+
+<p>To apply these embeddings, the dataset was first preprocessed: the text was lowercased and certain features were marked with special tokens (e.g. &lt;hashtag&gt; and &lt;allcaps&gt;).</p>
+
+<p>To see what the embeddings capture, we calculated cosine similarity scores between several word pairs (Table 1). These results show intuitive associations, but limitations remain. While 97.9% of our data is covered using the embedding model, some potentially useful tokens are not recognised. These similarity scores also don’t necessarily measure stance towards a topic: “Abortion” and “pro-life” are associated, but this does not reveal the stance of a tweet. Even antonyms can have similar embeddings.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Word pair</th>
+      <th style="text-align: left">Cosine similarity</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">Hillary - Clinton</td>
+      <td style="text-align: left">0.906</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Barack - Obama</td>
+      <td style="text-align: left">0.894</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Abortion - pro-life</td>
+      <td style="text-align: left">0.686</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Hillary - banana</td>
+      <td style="text-align: left">0.100</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><em>Table 1. Cosine similarity between selected word pairs using GloVe embeddings.</em></p>
+
+<p>Now that we have word representations, an Embed-and-Pool model was implemented, which averages word embeddings. A Long Short-Term Memory network (LSTM) was also made, which processes words sequentially (Hochreiter &amp; Schmidhuber, 1997).</p>
+
+<p>Using 100-dimensional Twitter GloVe embeddings, the LSTM achieved a higher cross-validation macro-F1 than Embed-and-Pool (51.93% versus 46.09%), despite their similar accuracies. This advantage persisted on the official test set, where the LSTM achieved a macro-F1 of 49.88% compared to 47.19% for Embed-and-Pool.</p>
+
+<p>Our error analysis showed that both models struggled with tweets including questions and out-of-vocabulary words. Text length and negation showed smaller differences in model performance. The LSTM’s advantage suggests that preserving word order can help, but processing words sequentially did not resolve all of these difficulties.</p>
+
+<h1 id="can-language-models-do-better">Can language models do better?</h1>
+
+<p>Our final approach incorporates the more modern idea of using language models. For this experiment, we used the relatively small instruction-tuned Qwen2.5-0.5B-Instruct model (Qwen Team, 2024).</p>
+
+<p>The model is instructed to identify the stance of a tweet. We used two different prompting types: meta and roleplay prompting. In separate tests, we altered the order in which stances or demonstrations were presented.</p>
+
+<p>Three different modelling methods were used for this experiment. With zero-shot prompting, the model is simply given the prompt, while few-shot prompting includes a limited number of labelled examples demonstrating the task. We also implemented fine-tuning in the form of LoRA, which freezes pretrained model weights and learns small trainable updates, reducing computational requirements (Hu et al., 2022).</p>
+
+<p>For all experiments, certain hyperparameters were adjusted: temperature and top-p for prompting, the number of examples for few-shot prompting, and learning rate, number of epochs and rank for fine-tuning. Table 2 shows selected results. Surprisingly, few-shot prompting reduced baseline macro-F1 from 28.4% to 23.8%. Reversing the demonstrations increased it to 30.3%, suggesting that presentation matters. Reversing the contents increased few-shot accuracy to 44.4%, but macro-F1 only reached 27.5%. Fine-tuning for three epochs achieved the highest macro-F1 (32.7%), still below our previous models.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Run</th>
+      <th style="text-align: left">Instruction</th>
+      <th style="text-align: left">Accuracy</th>
+      <th style="text-align: left">Macro-F1</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">Baseline</td>
+      <td style="text-align: left">Zero-shot</td>
+      <td style="text-align: left">0.371</td>
+      <td style="text-align: left">0.284</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Baseline</td>
+      <td style="text-align: left">Few-shot</td>
+      <td style="text-align: left">0.331</td>
+      <td style="text-align: left">0.238</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">3 demonstrations</td>
+      <td style="text-align: left">Few-shot</td>
+      <td style="text-align: left">0.273</td>
+      <td style="text-align: left">0.221</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Reversed demonstrations</td>
+      <td style="text-align: left">Few-shot</td>
+      <td style="text-align: left">0.395</td>
+      <td style="text-align: left">0.303</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Reversed label order</td>
+      <td style="text-align: left">Few-shot</td>
+      <td style="text-align: left">0.444</td>
+      <td style="text-align: left">0.275</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Roleplay prompt</td>
+      <td style="text-align: left">Zero-shot</td>
+      <td style="text-align: left">0.268</td>
+      <td style="text-align: left">0.231</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Baseline</td>
+      <td style="text-align: left">Fine-tuned</td>
+      <td style="text-align: left">0.477</td>
+      <td style="text-align: left">0.297</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">3 epochs</td>
+      <td style="text-align: left">Fine-tuned</td>
+      <td style="text-align: left"><strong>0.479</strong></td>
+      <td style="text-align: left"><strong>0.327</strong></td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Lower learning rate</td>
+      <td style="text-align: left">Fine-tuned</td>
+      <td style="text-align: left">0.357</td>
+      <td style="text-align: left">0.272</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><em>Table 2. Qwen performance across prompting and fine-tuning configurations.</em></p>
+
+<p>We also investigated the robustness of these models by lowercasing text, paraphrasing tweets using DIPPER (Krishna et al., 2023) and using out-of-distribution (OOD) data. For OOD data, we used fifteen climate-related abstracts, which we found interesting due to the shift in language formality. This small, single-target sample limits what we can conclude about generalisation.</p>
+
+<p>The results of these experiments showed a consistent weakness in the language model approach: our model disregarded one of the three stance classes when labelling. This, along with inconsistencies when predicting the other two classes, helps explain its low macro-F1.</p>
+
+<h1 id="does-complexity-pay-off">Does complexity pay off?</h1>
+
+<p>Table 3 gives a summary of the achieved scores across the projects. For Qwen, it reports the baseline configurations rather than the best runs in Table 2. The finding that we were not expecting was that the models in project 3 would perform the worst. Even its best configuration in Table 2 did not match the earlier models on macro-F1. Possible explanations are the LLM’s limited capacity, the implicit meanings in tweets and the amount of training data, but we did not isolate these effects.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Model</th>
+      <th style="text-align: left">Accuracy (%)</th>
+      <th style="text-align: left">Macro-F1 (%)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">Logistic Regression</td>
+      <td style="text-align: left">56.97 ± 1.36</td>
+      <td style="text-align: left">54.17 ± 1.92</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Single Hidden Layer MLP</td>
+      <td style="text-align: left">59.75 ± 2.06</td>
+      <td style="text-align: left">55.25 ± 3.24</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Double Hidden Layer MLP</td>
+      <td style="text-align: left">59.06 ± 3.04</td>
+      <td style="text-align: left">53.87 ± 5.00</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Embed-and-Pool</td>
+      <td style="text-align: left">56.37 ± 1.84</td>
+      <td style="text-align: left">46.09 ± 1.62</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">LSTM</td>
+      <td style="text-align: left">56.65 ± 1.39</td>
+      <td style="text-align: left">51.93 ± 3.28</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Zero-shot Qwen</td>
+      <td style="text-align: left">37.06 ± 1.73</td>
+      <td style="text-align: left">28.37 ± 1.23</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Few-shot Qwen</td>
+      <td style="text-align: left">33.08 ± 7.19</td>
+      <td style="text-align: left">23.76 ± 7.34</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Fine-tuned Qwen (LoRA)</td>
+      <td style="text-align: left">47.70 ± 1.47</td>
+      <td style="text-align: left">29.67 ± 1.47</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><em>Table 3. Cross-validation accuracy and macro-F1 across the three projects.</em></p>
+
+<p>Altogether, we have experienced how hard it can be to get satisfactory results and how hyperparameter tuning can feel like an uphill battle. We would like to highlight some of these issues.</p>
+
+<p>Let us start with the observation that more complex models did not always perform better. We first encountered this in project 1. In three out of the five topics, logistic regression seemed to perform best, and in the remaining two it was the single-hidden-layer MLP. The double-hidden-layer MLP was not the best in any topic. However, the LSTM outperformed Embed-and-Pool on macro-F1. Across projects, we changed both architectures and representations, so we cannot attribute differences to complexity alone. Comparisons also depend on using consistent data splits and evaluation metrics.</p>
+
+<p>Another issue that we had to deal with was the amount of data for our task. With only 2,914 tweets in the training and validation pool, our models may have been limited by the amount of data. In project 2, we checked whether a decrease in training data hurts the models’ performance, and it did. Based on these experiments, we suspect that more training data could lead to better results, although we do not know how far this trend extends. If it was not for the time constraints, we would have liked to experiment with data augmentation.</p>
+
+<p>Throughout the projects, we have come up with more ideas that could have improved the results. For our task specifically, it could be interesting to evaluate the effect of explicitly providing the stance target as input. Removing neutral tweets could also help us investigate the difficulty of predicting NONE, although this would change the original task.</p>
+
+<p>In project 3, we would have liked to try different LLMs and more diverse prompting. For example, besides flipping the MCQ answers, we ideally would have evaluated all six possible label orders. Another improvement that can be relevant for any project, and also for you as a reader, is validation-based early stopping instead of a fixed number of epochs. This could reduce the risk of undertraining or overfitting.</p>
+
+<h1 id="final-note">Final Note</h1>
+
+<p>Hopefully, these possible improvements could be useful for your own projects. Despite us not always being satisfied with the results, we ultimately did the projects to learn. Remember our first two tweets? An extra hidden layer cannot recover the word order that our representation discarded. For the models we tested, more complexity was no guarantee of better stance detection. What matters is whether it helps the model capture the information the task requires.</p>
+
+<h1 id="references">References</h1>
+
+<p>Barbieri, F., Camacho-Collados, J., Espinosa Anke, L., &amp; Neves, L. (2020). TweetEval: Unified benchmark and comparative evaluation for tweet classification. In T. Cohn, Y. He, &amp; Y. Liu (Eds.), <em>Findings of the Association for Computational Linguistics: EMNLP 2020</em> (pp. 1644–1650). Association for Computational Linguistics. <a href="https://doi.org/10.18653/v1/2020.findings-emnlp.148">https://doi.org/10.18653/v1/2020.findings-emnlp.148</a></p>
+
+<p>Benavoli, A., Corani, G., Demšar, J., &amp; Zaffalon, M. (2017). Time for a change: A tutorial for comparing multiple classifiers through Bayesian analysis. <em>Journal of Machine Learning Research, 18</em>(77), 1–36. <a href="https://jmlr.org/papers/v18/16-305.html">https://jmlr.org/papers/v18/16-305.html</a></p>
+
+<p>Hochreiter, S., &amp; Schmidhuber, J. (1997). Long short-term memory. <em>Neural Computation, 9</em>(8), 1735–1780. <a href="https://doi.org/10.1162/neco.1997.9.8.1735">https://doi.org/10.1162/neco.1997.9.8.1735</a></p>
+
+<p>Hu, E. J., Shen, Y., Wallis, P., Allen-Zhu, Z., Li, Y., Wang, S., Wang, L., &amp; Chen, W. (2022). LoRA: Low-rank adaptation of large language models. <em>International Conference on Learning Representations.</em> <a href="https://openreview.net/forum?id=nZeVKeeFYf9">https://openreview.net/forum?id=nZeVKeeFYf9</a></p>
+
+<p>Krishna, K., Song, Y., Karpinska, M., Wieting, J., &amp; Iyyer, M. (2023). Paraphrasing evades detectors of AI-generated text, but retrieval is an effective defense. <em>Advances in Neural Information Processing Systems, 36</em>. <a href="https://doi.org/10.52202/075280-1195">https://doi.org/10.52202/075280-1195</a></p>
+
+<p>Mohammad, S., Kiritchenko, S., Sobhani, P., Zhu, X., &amp; Cherry, C. (2016). SemEval-2016 Task 6: Detecting stance in tweets. In S. Bethard, M. Carpuat, D. Cer, D. Jurgens, P. Nakov, &amp; T. Zesch (Eds.), <em>Proceedings of the 10th International Workshop on Semantic Evaluation (SemEval-2016)</em> (pp. 31–41). Association for Computational Linguistics. <a href="https://doi.org/10.18653/v1/S16-1003">https://doi.org/10.18653/v1/S16-1003</a></p>
+
+<p>Pennington, J., Socher, R., &amp; Manning, C. D. (2014). GloVe: Global vectors for word representation. In A. Moschitti, B. Pang, &amp; W. Daelemans (Eds.), <em>Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP)</em> (pp. 1532–1543). Association for Computational Linguistics. <em><a href="https://doi.org/10.3115/v1/D14-1162">https://doi.org/10.3115/v1/D14-1162</a></em></p>
+
+<p>Qwen Team. (2024). <em>Qwen2.5-0.5B-Instruct</em> [Large language model]. Hugging Face. <a href="https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct">https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct</a></p>
+
+<p>Ribeiro, M. T., Singh, S., &amp; Guestrin, C. (2016). “Why should I trust you?”: Explaining the predictions of any classifier. In <em>Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining</em> (pp. 1135–1144). Association for Computing Machinery. <a href="https://doi.org/10.1145/2939672.2939778">https://doi.org/10.1145/2939672.2939778</a></p>
+
+<p>Sennrich, R., Haddow, B., &amp; Birch, A. (2016). Neural machine translation of rare words with subword units. In K. Erk &amp; N. A. Smith (Eds.), <em>Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)</em> (pp. 1715–1725). Association for Computational Linguistics. <a href="https://doi.org/10.18653/v1/P16-1162">https://doi.org/10.18653/v1/P16-1162</a></p>
+
+<p>Sobhani, P., Mohammad, S., &amp; Kiritchenko, S. (2016). Detecting stance in tweets and analyzing its interaction with sentiment. In C. Gardent, R. Bernardi, &amp; I. Titov (Eds.), <em>Proceedings of the Fifth Joint Conference on Lexical and Computational Semantics</em> (pp. 159–169). Association for Computational Linguistics. <a href="https://doi.org/10.18653/v1/S16-2021">https://doi.org/10.18653/v1/S16-2021</a></p>
+
+
+  </div>
+
+  
+</article>
+
+            
+            <footer class="site-footer">
+                <!-- SVG icons from https://iconmonstr.com -->
+                
+                <!-- Github icon -->
+                <span class="my-span-icon">
+                    <a href="https://github.com/RichardB3737" aria-label="RichardB3737's GitHub" title="RichardB3737's GitHub">
+                        <svg class="my-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                </span>
+                
+                <!-- RSS icon -->
+                
+                <span class="my-span-icon">
+                    <a href="http://localhost:4000/nlp1/feed.xml" aria-label="RSS feed" title="RichardB3737's RSS feed">
+                        <svg class="my-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm-3.374 17c-.897 0-1.626-.727-1.626-1.624s.729-1.624 1.626-1.624 1.626.727 1.626 1.624-.729 1.624-1.626 1.624zm3.885 0c-.03-3.022-2.485-5.474-5.511-5.504v-2.406c4.361.03 7.889 3.555 7.92 7.91h-2.409zm4.081 0c-.016-5.297-4.303-9.571-9.592-9.594v-2.406c6.623.023 11.985 5.384 12 12h-2.408z"/></svg>
+                    </a>
+                </span>
+                
+                
+                <!-- Contact icon -->
+                
+                
+                
+            </footer>
+        </section>
+        
+        <script>
+            var menu = document.querySelector("nav.site-nav");
+            var checkbox = document.getElementById("nav-trigger");
+            
+            // close menu if click outside menu
+            document.addEventListener("click", function(e) {
+                if (menu != e.target &&
+                        !isDescendant(menu, e.target)) {
+                    checkbox.checked = false;
+                }
+            }, false);
+            
+            function isDescendant(parent, child) {
+                var node = child.parentNode;
+                while (node != null) {
+                    if (node == parent) {
+                        return true;
+                    }
+                    node = node.parentNode;
+                }
+                return false;
+            }  
+        </script>
+        
+    </body>
+    </html>
+    
